@@ -18,8 +18,8 @@ Busco mi primer puesto como desarrollador junior (backend o full stack), presenc
 
 ## Experiencia
 
-- **Desarrollador de software freelance** (mar. 2026 a la actualidad)
-  - RENAFIPSE, plataforma educativa Aprendo: módulo de facturación y verificación de pagos por transferencia, webhook de pagos de PayPhone, pruebas unitarias con JUnit y despliegue con Docker Compose y Cloudflare Tunnel en un servidor Linux. Spring Boot, PostgreSQL y Angular.
+- **Desarrollador de software freelance** (feb. 2026 a la actualidad)
+  - RENAFIPSE, plataforma educativa Aprendo: inicio de sesión con Google OAuth2, subida de archivos a MinIO, integración con PayPhone (inicial y webhook de pagos), módulo de facturación y verificación de pagos por transferencia, pruebas unitarias con JUnit y despliegue con Docker Compose y Cloudflare Tunnel en un servidor Linux. Spring Boot, PostgreSQL y Angular.
   - DP Gestión Deportiva: sitio web [somosdp.com](https://somosdp.com) con Next.js y TypeScript.
 - **Practicante de desarrollo backend, RENAFIPSE** (dic. 2025 a feb. 2026, 240 horas): consultas y revisión de datos en Oracle en el sistema existente, inicio del nuevo sistema con Spring Boot y PostgreSQL (registro e inicio de sesión con JWT) y despliegue en entorno de prueba.
 
