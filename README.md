@@ -6,6 +6,8 @@ Tecnólogo en Desarrollo de Software (Instituto Superior Tecnológico del Azuay)
 Desarrollo APIs REST con Spring Boot, Spring Security y JWT, e interfaces web con Angular y Next.js.
 Busco mi primer puesto como desarrollador junior (backend o full stack), presencial en Cuenca, híbrido o remoto.
 
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/renzo-farez-0a535415a) · farezr09@gmail.com
+
 ## Proyectos destacados
 
 | Proyecto | Qué es | Mi rol | Stack |
